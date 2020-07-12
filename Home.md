@@ -1,7 +1,7 @@
 # Welcome to the Retrogame-Handler wiki!
 
 How to use (This is written for RG350 but should work on other devices)
-
+## FTP ##
 First you should go to options and set up your connection to the console
 If you connect from USB (this is also working via WiFi)
 ![Option](http://timeonline.se/RGHandler/images/FtpSettingsEmpty.png)
