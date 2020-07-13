@@ -1,4 +1,4 @@
-# Explorer
+# Connect to console
 The console must be connected thru USB or WiFi and the setting must be in place.
 
 ## Connect
