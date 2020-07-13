@@ -16,7 +16,7 @@ The scraper engine will trying to find the right name but for the best result us
 
 <img src="http://timeonline.se/RGHandler/images/Scrap3.png" alt="drawing" width="550"/> 
 
-6. The Scraper engine is trying to pare file to the right image, but look thru the images to see what is missing and what is selected or not.
+6. The Scraper engine is trying to pare file to the right image, but please look thru the images to see what is missing and what is selected or not.
 
 <img src="http://timeonline.se/RGHandler/images/Scrap4.png" alt="drawing" width="550"/>
 
