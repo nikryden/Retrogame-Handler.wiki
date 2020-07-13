@@ -1,5 +1,5 @@
 # Connect to console
-The console must be connected thru USB or WiFi and the setting must be in place.
+The console must be connected thru USB or WiFi and the [Settings](https://github.com/nikryden/Retrogame-Handler/wiki/FTP-Settings) must be in place.
 
 ## Connect
 1. Choose Explorer
