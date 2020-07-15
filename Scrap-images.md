@@ -7,6 +7,9 @@ The scraper engine will trying to find the right name but for the best result us
 
 1. Go to your roms folder
 2. Choose the console folder you like to scrap
+
+<img src="http://timeonline.se/RGHandler/images/Scrap1.png" alt="drawing" width="450"/> 
+
 3. Click <img src="http://timeonline.se/RGHandler/images/ScrapImage.png" alt="drawing" width="25"/> to go to the scrap page
 4. Select a platform 
 
