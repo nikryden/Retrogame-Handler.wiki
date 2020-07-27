@@ -2,8 +2,7 @@
 
 To scrap images you must be connected to the console.
 
-`Tip Go thru your file/folder names so it use right names.
-The scraper engine will trying to find the right name but for the best result use the game names like Advance Wars.zip`
+`Tip. Make sure the names of the files match the names of the games. For example "Advance Wars(U).zip"`
 
 1. Go to your roms folder
 2. Choose the console folder you like to scrap
