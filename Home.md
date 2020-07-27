@@ -2,7 +2,7 @@
 
 ### This is a work in progress
 
-## How to use (This is written for RG350 but should work on other devices) 
+## How to use (This is written for RG350 but should work on other Linux based OS devices) 
 
 Please use the menu on the right.
 
