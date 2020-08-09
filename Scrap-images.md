@@ -18,9 +18,18 @@ To scrap images you must be connected to the console.
 
 <img src="http://timeonline.se/RGHandler/images/Scrap3_2.png" alt="drawing" width="550"/> 
 
+`Tip. You can first search by filename and then upload result, then tick Use directory name and "Skip if exists"`
+
 6. The Scraper engine is trying to pare file to the right image, but please look thru the images to see what is missing and what is selected or not.
 
 <img src="http://timeonline.se/RGHandler/images/ScrapPage2.png" alt="drawing" width="550"/>
 
-7. Select image size
-8. Upload to console
+7. If you have games with no result you can right click the root game title to open menu
+<img src="http://timeonline.se/RGHandler/images/ScrapPageMenu.png" alt="drawing" width="550"/>
+
+* **Change game file name** let you change the name of the file 
+* **Manual search** let you change the search string
+* **Copy the title to clipboard** copies the game path (I now it's misleading but that will be change in next version)
+* **Info** some game info
+8. Select image size
+9. Upload to console
