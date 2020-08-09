@@ -9,14 +9,14 @@ To scrap images you must be connected to the console.
 
 <img src="http://timeonline.se/RGHandler/images/Scrap1.png" alt="drawing" width="450"/> 
 
-3. Click <img src="http://timeonline.se/RGHandler/images/ScrapImage.png" alt="drawing" width="25"/> to go to the scrap page
+3. Click <img src="http://timeonline.se/RGHandler/images/Scrap3_2.png" alt="drawing" width="25"/> to go to the scrap page
 4. Select a platform 
 
 <img src="http://timeonline.se/RGHandler/images/Scrap2.png" alt="drawing" width="250"/> 
 
 5. Scrap image.
 
-<img src="http://timeonline.se/RGHandler/images/Scrap3.png" alt="drawing" width="550"/> 
+<img src="http://timeonline.se/RGHandler/images/Scrap3_2.png" alt="drawing" width="550"/> 
 
 6. The Scraper engine is trying to pare file to the right image, but please look thru the images to see what is missing and what is selected or not.
 
