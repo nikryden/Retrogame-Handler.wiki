@@ -29,7 +29,7 @@ To scrap images you must be connected to the console.
 
 * **Change game file name** let you change the name of the file 
 * **Manual search** let you change the search string
-* **Copy the title to clipboard** copies the game path (I now it's misleading but that will be change in next version)
+* **Copy the title to clipboard** copies the game path (I know it's misleading but that will be change in next version)
 * **Info** some game info
 8. Select image size
 9. Upload to console
