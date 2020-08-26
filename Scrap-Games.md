@@ -1,4 +1,4 @@
-# Scrap images
+# Scrap Games
 
 To scrap images you must be connected to the console.
 
