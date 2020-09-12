@@ -1,6 +1,8 @@
 # Scrap Games
 
-To scrap images you must be connected to the console.
+To scrap images you must register, it's totally free, no strings attach. It's a way for me to have control, get some statistic and maybe prevent missus.
+
+Then you must connected to the console.
 
 `Tip. Make sure the names of the files match the names of the games. For example "Advance Wars(U).zip"`
 
