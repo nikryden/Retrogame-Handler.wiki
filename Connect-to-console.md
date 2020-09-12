@@ -3,7 +3,7 @@ The console must be connected thru USB or WiFi and the [Settings](https://github
 
 ## Connect
 1. Choose Explorer
-<img src="http://timeonline.se/RGHandler/images/2020-07-13%2021_30_53-Menu.png" alt="drawing" width="150"/>
+<img src="http://timeonline.se/RGHandler/images/2020-07-13%2021_30_53-Menu.png?t=123455" alt="drawing" width="150"/>
 
 2. Connect
 <img src="http://timeonline.se/RGHandler/images/2020-07-13%2021_26_47-Connect.png" alt="drawing" width="150"/>
