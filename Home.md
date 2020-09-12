@@ -4,7 +4,7 @@
 
 ## How to use (This is written for RG350 but should work on other Linux based OS devices) 
 
-Please use the menu on the right.
+**Please use the menu on the right.**
 
 
 1. First step thing you must do is go in to the option and create a FTP connection [FTP Settings](https://github.com/nikryden/Retrogame-Handler/wiki/FTP-Settings).
